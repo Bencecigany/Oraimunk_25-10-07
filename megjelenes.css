@@ -1,0 +1,103 @@
+body {
+    background-color: green;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    letter-spacing: 3px;
+}
+
+p {
+    color: black;
+}
+
+#ananasz {
+    float: left;
+    height: 150px;
+    padding-left: 10px;
+}
+
+table, td {
+    border: 2px black solid;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+table{
+    /*float: unset;
+    float: none;*/
+    clear: both;
+    border-collapse: collapse;
+}
+
+#vidam{
+    background-image: url('kepek/smiley2.png');
+    background-position: center center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li {
+    background-image: url('kepek/smiley2.png');
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 20px 20px;
+    padding-left: 30px;
+    line-height: 25px;
+}
+
+ol {
+    list-style-type: none;
+    padding-left: 20px;
+}
+
+/* Text formatting feladat CSS */
+div {
+    border: 1px solid grey;
+    margin: 0 50px;
+    padding: 30px 0;
+    background-color: white;
+}
+
+div p {
+    text-indent: 50px;
+    text-align: justify;
+    margin: 0 20px;
+}
+
+div a {
+    text-decoration: none;
+}
+
+div h1 {
+    color: black;
+    text-transform: capitalize;
+}
+
+/* 6. feladat - címsorok formázása */
+h2 {
+    text-decoration: underline;
+}
+
+p {
+    font-weight: bold;
+}
+
+h4 {
+    font-style: italic;
+}
+
+/* 7. feladat - paris kép formázása */
+#paris {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto;
+}
